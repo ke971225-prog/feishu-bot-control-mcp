@@ -1,0 +1,18 @@
+{
+  "routing_notes": "Example bot registry. Copy to muse_fleet_registry.json and fill your own chat IDs.",
+  "groups": {
+    "default_group": {
+      "chat_id": "oc_example_group_chat_id",
+      "name": "My Bot Group"
+    }
+  },
+  "bots": [
+    {
+      "name": "worker-1",
+      "open_id": "ou_example_bot_open_id",
+      "private_chat_id": "oc_example_private_chat_id",
+      "capabilities": ["general", "research"],
+      "load_level": "LOW"
+    }
+  ]
+}
